@@ -23,11 +23,3 @@ Very important is to have installed only OpenJDK 11 on your system. You can chec
 3. Results should be in a folder like this: subdivisions/Djibouti/Djibouti_merged_geojson/2023-10-26_14-54-06
 
 4. The final output with the checks of interest is in the main kaart-atlas folder like this: Andorra_2024-01-02_13-11-20
-
-For the count_cases.py 
-
-Dependencies:
-
-1. pip install pandas
-2. pip install pyarrow
-3. pip install openpyxl
