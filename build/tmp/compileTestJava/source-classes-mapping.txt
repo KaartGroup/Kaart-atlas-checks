@@ -1,0 +1,526 @@
+org/openstreetmap/atlas/checks/validation/intersections/LineCrossingWaterBodyCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.LineCrossingWaterBodyCheckTestRule
+org/openstreetmap/atlas/checks/event/CheckFlagFileProcessorTest.java
+ org.openstreetmap.atlas.checks.event.CheckFlagFileProcessorTest
+org/openstreetmap/atlas/checks/validation/intersections/BoundaryIntersectionCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.BoundaryIntersectionCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/UnknownHighwayTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.UnknownHighwayTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/intersections/IntersectionAtDifferentLayersCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.IntersectionAtDifferentLayersCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/UnusualLayerTagsCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.UnusualLayerTagsCheckTestRule
+org/openstreetmap/atlas/checks/distributed/ShardedIntegrityChecksSparkJobTest.java
+ org.openstreetmap.atlas.checks.distributed.ShardedIntegrityChecksSparkJobTest
+org/openstreetmap/atlas/checks/validation/linear/edges/ShortSegmentCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ShortSegmentCheckTestRule
+org/openstreetmap/atlas/checks/maproulette/MapRouletteUploadCommandTest.java
+ org.openstreetmap.atlas.checks.maproulette.MapRouletteUploadCommandTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutConnectorCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutConnectorCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SignPostCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SignPostCheckTestRule
+org/openstreetmap/atlas/checks/utility/ElevationUtilitiesTest.java
+ org.openstreetmap.atlas.checks.utility.ElevationUtilitiesTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutClosedLoopCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutClosedLoopCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/ConflictingAreaTagCombinationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ConflictingAreaTagCombinationCheckTestRule
+org/openstreetmap/atlas/checks/validation/areas/WaterbodyAndIslandSizeTest.java
+ org.openstreetmap.atlas.checks.validation.areas.WaterbodyAndIslandSizeTest
+org/openstreetmap/atlas/checks/validation/areas/SpikyBuildingCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.SpikyBuildingCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/BoundaryIntersectionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.BoundaryIntersectionCheckTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidCharacterNameTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidCharacterNameTagCheckTest
+org/openstreetmap/atlas/checks/validation/linear/MalformedPolyLineCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.MalformedPolyLineCheckTestRule
+org/openstreetmap/atlas/checks/base/checks/ContextAwareTestCheck.java
+ org.openstreetmap.atlas.checks.base.checks.ContextAwareTestCheck
+org/openstreetmap/atlas/checks/base/CountryTest.java
+ org.openstreetmap.atlas.checks.base.CountryTest
+org/openstreetmap/atlas/checks/validation/areas/TallBuildingCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.TallBuildingCheckTestRule
+org/openstreetmap/atlas/checks/base/checks/BaseTestCheck.java
+ org.openstreetmap.atlas.checks.base.checks.BaseTestCheck
+org/openstreetmap/atlas/checks/validation/intersections/BuildingRoadIntersectionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.BuildingRoadIntersectionCheckTest
+org/openstreetmap/atlas/checks/validation/tag/HighwayToFerryTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayToFerryTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/SourceMaxspeedCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.SourceMaxspeedCheckTest
+org/openstreetmap/atlas/checks/event/MetricFileGeneratorTest.java
+ org.openstreetmap.atlas.checks.event.MetricFileGeneratorTest
+org/openstreetmap/atlas/checks/validation/tag/AbbreviatedAddressStreetCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.AbbreviatedAddressStreetCheckTest
+org/openstreetmap/atlas/checks/utility/OpenStreetMapCheckFlagConverterTest.java
+ org.openstreetmap.atlas.checks.utility.OpenStreetMapCheckFlagConverterTest
+org/openstreetmap/atlas/checks/validation/points/LoneBuildingNodeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.LoneBuildingNodeCheckTest
+org/openstreetmap/atlas/checks/validation/tag/RoadNameSpellingConsistencyCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.RoadNameSpellingConsistencyCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/RouteRelationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.RouteRelationCheckTest
+org/openstreetmap/atlas/checks/utility/IntersectionUtilitiesTest.java
+ org.openstreetmap.atlas.checks.utility.IntersectionUtilitiesTest
+org/openstreetmap/atlas/checks/validation/tag/HighwayAccessCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayAccessCheckTest
+org/openstreetmap/atlas/checks/distributed/ShardedCheckFlagsTaskTest.java
+ org.openstreetmap.atlas.checks.distributed.ShardedCheckFlagsTaskTest
+org/openstreetmap/atlas/checks/validation/tag/ConstructionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ConstructionCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutMissingTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutMissingTagCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/AtGradeSignPostCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.AtGradeSignPostCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SeparateSidewalkTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SeparateSidewalkTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/InvalidMiniRoundaboutCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.InvalidMiniRoundaboutCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/TunnelBridgeHeightLimitCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.TunnelBridgeHeightLimitCheckTest
+org/openstreetmap/atlas/checks/validation/tag/FixMeReviewCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.FixMeReviewCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/HighwayMissingNameAndRefTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayMissingNameAndRefTagCheckTest
+org/openstreetmap/atlas/checks/maproulette/MapRouletteClientTest.java
+ org.openstreetmap.atlas.checks.maproulette.MapRouletteClientTest
+org/openstreetmap/atlas/checks/validation/linear/edges/FloatingEdgeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.FloatingEdgeCheckTest
+org/openstreetmap/atlas/checks/validation/areas/OverlappingAOIPolygonCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.OverlappingAOIPolygonCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutConnectorCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutConnectorCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutValenceCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutValenceCheckTest
+org/openstreetmap/atlas/checks/base/checks/BaseTestRule.java
+ org.openstreetmap.atlas.checks.base.checks.BaseTestRule
+org/openstreetmap/atlas/checks/validation/intersections/LevelCrossingOnRailwayCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.LevelCrossingOnRailwayCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/OpenBoundaryCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.OpenBoundaryCheckTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidTagsCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidTagsCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/LoneNodeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.LoneNodeCheckTest
+org/openstreetmap/atlas/checks/validation/tag/DuplicateMapFeatureCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.DuplicateMapFeatureCheckTest
+org/openstreetmap/atlas/checks/validation/tag/RoadNameSpellingConsistencyCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.RoadNameSpellingConsistencyCheckTest
+org/openstreetmap/atlas/checks/event/CheckFlagEventTestRule.java
+ org.openstreetmap.atlas.checks.event.CheckFlagEventTestRule
+org/openstreetmap/atlas/checks/validation/linear/lines/GeneralizedCoastlineCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.lines.GeneralizedCoastlineCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/SelfIntersectingPolylineTestCaseRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.SelfIntersectingPolylineTestCaseRule
+org/openstreetmap/atlas/checks/validation/tag/ImproperAndUnknownRoadNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ImproperAndUnknownRoadNameCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SnakeRoadCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SnakeRoadCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/DuplicatePointCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.DuplicatePointCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/ApproximateWayCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ApproximateWayCheckTestRule
+org/openstreetmap/atlas/checks/validation/areas/OverlappingAOIPolygonCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.OverlappingAOIPolygonCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/MalformedPolyLineCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.MalformedPolyLineCheckTest
+org/openstreetmap/atlas/checks/validation/areas/WaterbodyAndIslandSizeTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.WaterbodyAndIslandSizeTestRule
+org/openstreetmap/atlas/checks/validation/areas/ShadowDetectionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.ShadowDetectionCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/UnwalkableWaysCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.UnwalkableWaysCheckTestRule
+org/openstreetmap/atlas/checks/flag/serializer/CheckFlagDeserializerTest.java
+ org.openstreetmap.atlas.checks.flag.serializer.CheckFlagDeserializerTest
+org/openstreetmap/atlas/checks/validation/linear/edges/MalformedRoundaboutCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.MalformedRoundaboutCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/DuplicateWaysCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.DuplicateWaysCheckTest
+org/openstreetmap/atlas/checks/validation/relations/InvalidTurnRestrictionTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidTurnRestrictionTestRule
+org/openstreetmap/atlas/checks/validation/tag/HighwayAccessCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayAccessCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/InconsistentRoadClassificationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.InconsistentRoadClassificationCheckTest
+org/openstreetmap/atlas/checks/validation/points/NodeValenceCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.NodeValenceCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/LineCrossingBuildingCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.LineCrossingBuildingCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/DuplicateWaysCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.DuplicateWaysCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SignPostCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SignPostCheckTest
+org/openstreetmap/atlas/checks/validation/tag/GenericTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.GenericTagCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/ValenceOneImportantRoadCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ValenceOneImportantRoadCheckTestRule
+org/openstreetmap/atlas/checks/commands/JSONFlagDiffSubCommandTestRule.java
+ org.openstreetmap.atlas.checks.commands.JSONFlagDiffSubCommandTestRule
+org/openstreetmap/atlas/checks/validation/tag/InvalidLanesTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidLanesTagCheckTest
+org/openstreetmap/atlas/checks/validation/tag/SourceMaxspeedCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.SourceMaxspeedCheckTestRule
+org/openstreetmap/atlas/checks/atlas/predicates/ValuePredicatesTest.java
+ org.openstreetmap.atlas.checks.atlas.predicates.ValuePredicatesTest
+org/openstreetmap/atlas/checks/utility/ElevationUtilitiesTestRule.java
+ org.openstreetmap.atlas.checks.utility.ElevationUtilitiesTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutHighwayTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutHighwayTagCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/BuildingRoadIntersectionTestCaseRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.BuildingRoadIntersectionTestCaseRule
+org/openstreetmap/atlas/checks/validation/tag/AbbreviatedAddressStreetCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.AbbreviatedAddressStreetCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/LoneBuildingNodeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.LoneBuildingNodeCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/InvalidLanesTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidLanesTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/OneMemberRelationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.OneMemberRelationCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/DuplicateLocationInPolyLineCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.DuplicateLocationInPolyLineCheckTestRule
+org/openstreetmap/atlas/checks/validation/intersections/UnwalkableWaysCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.UnwalkableWaysCheckTest
+org/openstreetmap/atlas/checks/utility/OpenStreetMapCheckFlagConverterTestRule.java
+ org.openstreetmap.atlas.checks.utility.OpenStreetMapCheckFlagConverterTestRule
+org/openstreetmap/atlas/checks/validation/tag/InvalidAccessTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidAccessTagCheckTest
+org/openstreetmap/atlas/checks/validation/relations/InvalidTurnRestrictionTest.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidTurnRestrictionTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidCharacterNameTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidCharacterNameTagCheckTestRule
+org/openstreetmap/atlas/checks/utility/CompressionUtilitiesTest.java
+ org.openstreetmap.atlas.checks.utility.CompressionUtilitiesTest
+org/openstreetmap/atlas/checks/base/TagTest.java
+ org.openstreetmap.atlas.checks.base.TagTest
+org/openstreetmap/atlas/checks/validation/points/ConnectivityCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.ConnectivityCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/AbbreviatedNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.AbbreviatedNameCheckTest
+org/openstreetmap/atlas/checks/validation/linear/lines/WaterWayCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.lines.WaterWayCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/BigNodeBadDataCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.BigNodeBadDataCheckTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidTagsCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidTagsCheckTest
+org/openstreetmap/atlas/checks/validation/tag/HighwayMissingNameOrRefTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayMissingNameOrRefTagCheckTestRule
+org/openstreetmap/atlas/checks/utility/UniqueCheckFlagContainerTest.java
+ org.openstreetmap.atlas.checks.utility.UniqueCheckFlagContainerTest
+org/openstreetmap/atlas/checks/validation/intersections/OceanBleedingCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.OceanBleedingCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/EdgeCrossingEdgeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.EdgeCrossingEdgeCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/LineCrossingWaterBodyCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.LineCrossingWaterBodyCheckTest
+org/openstreetmap/atlas/checks/validation/tag/BridgeDetailedInfoCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.BridgeDetailedInfoCheckTest
+org/openstreetmap/atlas/checks/validation/linear/lines/GeneralizedCoastlineCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.lines.GeneralizedCoastlineCheckTestRule
+org/openstreetmap/atlas/checks/maproulette/MapRouletteUploadCommandTestRule.java
+ org.openstreetmap.atlas.checks.maproulette.MapRouletteUploadCommandTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutClosedLoopCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutClosedLoopCheckTest
+org/openstreetmap/atlas/checks/validation/points/ConnectivityCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.ConnectivityCheckTest
+org/openstreetmap/atlas/checks/validation/tag/ImproperAndUnknownRoadNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ImproperAndUnknownRoadNameCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/HighwayToFerryTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.HighwayToFerryTagCheckTest
+org/openstreetmap/atlas/checks/validation/geometry/InvalidGeometryCheckTest.java
+ org.openstreetmap.atlas.checks.validation.geometry.InvalidGeometryCheckTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidAccessTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidAccessTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SingleSegmentMotorwayCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SingleSegmentMotorwayCheckTest
+org/openstreetmap/atlas/checks/validation/tag/BridgeDetailedInfoCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.BridgeDetailedInfoCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/StreetNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.StreetNameCheckTest
+org/openstreetmap/atlas/checks/validation/tag/StreetNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.StreetNameCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/SimilarTagValueCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.SimilarTagValueCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/HighwayIntersectionTestCaseRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.HighwayIntersectionTestCaseRule
+org/openstreetmap/atlas/checks/validation/linear/edges/ShortSegmentCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ShortSegmentCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/InvalidPiersCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.InvalidPiersCheckTestRule
+org/openstreetmap/atlas/checks/distributed/AtlasFilePathResolverTest.java
+ org.openstreetmap.atlas.checks.distributed.AtlasFilePathResolverTest
+org/openstreetmap/atlas/checks/validation/tag/StreetNameIntegersOnlyCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.StreetNameIntegersOnlyCheckTestRule
+org/openstreetmap/atlas/checks/database/DatabaseConnectionTest.java
+ org.openstreetmap.atlas.checks.database.DatabaseConnectionTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SuddenHighwayTypeChangeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SuddenHighwayTypeChangeCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/InvalidSignBoardRelationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidSignBoardRelationCheckTest
+org/openstreetmap/atlas/checks/validation/areas/WaterAreaCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.WaterAreaCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/MissingRelationTypeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.MissingRelationTypeCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/AddressPointMatchCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.AddressPointMatchCheckTest
+org/openstreetmap/atlas/checks/validation/areas/TallBuildingCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.TallBuildingCheckTest
+org/openstreetmap/atlas/checks/validation/areas/PoolSizeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.PoolSizeCheckTest
+org/openstreetmap/atlas/checks/validation/points/DuplicateNodeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.DuplicateNodeCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/AtGradeSignPostCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.AtGradeSignPostCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/LongSegmentCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.LongSegmentCheckTest
+org/openstreetmap/atlas/checks/commands/FlagStatisticsSubCommandTestRule.java
+ org.openstreetmap.atlas.checks.commands.FlagStatisticsSubCommandTestRule
+org/openstreetmap/atlas/checks/validation/intersections/LevelCrossingOnRailwayCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.LevelCrossingOnRailwayCheckTest
+org/openstreetmap/atlas/checks/validation/areas/ConcerningAngleBuildingCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.ConcerningAngleBuildingCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/ProjectConfigurationTest.java
+ org.openstreetmap.atlas.checks.maproulette.data.ProjectConfigurationTest
+org/openstreetmap/atlas/checks/utility/CommonMethodsTestRule.java
+ org.openstreetmap.atlas.checks.utility.CommonMethodsTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/ApproximateWayCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ApproximateWayCheckTest
+org/openstreetmap/atlas/checks/validation/relations/DuplicateRelationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.DuplicateRelationCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/LongNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.LongNameCheckTestRule
+org/openstreetmap/atlas/checks/base/CheckResourceLoaderTest.java
+ org.openstreetmap.atlas.checks.base.CheckResourceLoaderTest
+org/openstreetmap/atlas/checks/validation/tag/ConditionalRestrictionCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ConditionalRestrictionCheckTestRule
+org/openstreetmap/atlas/checks/validation/areas/SpikyBuildingCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.SpikyBuildingCheckTestRule
+org/openstreetmap/atlas/checks/validation/intersections/LineCrossingBuildingCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.LineCrossingBuildingCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/InvalidPiersCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.InvalidPiersCheckTest
+org/openstreetmap/atlas/checks/event/CheckFlagGeoJsonProcessorTest.java
+ org.openstreetmap.atlas.checks.event.CheckFlagGeoJsonProcessorTest
+org/openstreetmap/atlas/checks/validation/areas/PedestrianAreaOverlappingEdgeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.PedestrianAreaOverlappingEdgeCheckTest
+org/openstreetmap/atlas/checks/validation/tag/InvalidTurnLanesValueCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidTurnLanesValueCheckTest
+org/openstreetmap/atlas/checks/base/ChallengeTest.java
+ org.openstreetmap.atlas.checks.base.ChallengeTest
+org/openstreetmap/atlas/checks/event/CheckFlagEventTest.java
+ org.openstreetmap.atlas.checks.event.CheckFlagEventTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SingleSegmentMotorwayCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SingleSegmentMotorwayCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/RoadLinkCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoadLinkCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/cooperative_challenge/TagChangeOperationTest.java
+ org.openstreetmap.atlas.checks.maproulette.data.cooperative_challenge.TagChangeOperationTest
+org/openstreetmap/atlas/checks/validation/points/EnclosedBuildingNodeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.EnclosedBuildingNodeCheckTest
+org/openstreetmap/atlas/checks/maproulette/MapRouletteConfigurationTest.java
+ org.openstreetmap.atlas.checks.maproulette.MapRouletteConfigurationTest
+org/openstreetmap/atlas/checks/validation/intersections/EdgeCrossingEdgeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.EdgeCrossingEdgeCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/InvalidMultiPolygonRelationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidMultiPolygonRelationCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/ValenceOneImportantRoadCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.ValenceOneImportantRoadCheckTest
+org/openstreetmap/atlas/checks/validation/relations/OpenBoundaryCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.OpenBoundaryCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/GenericTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.GenericTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/RoadNameGapCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.RoadNameGapCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/ChallengeSerializationTest.java
+ org.openstreetmap.atlas.checks.maproulette.data.ChallengeSerializationTest
+org/openstreetmap/atlas/checks/commands/FlagStatisticsSubCommandTest.java
+ org.openstreetmap.atlas.checks.commands.FlagStatisticsSubCommandTest
+org/openstreetmap/atlas/checks/validation/linear/edges/LongSegmentCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.LongSegmentCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/RoadNameGapCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.RoadNameGapCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/NodeValenceCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.NodeValenceCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/ShortNameCheckTestCaseRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ShortNameCheckTestCaseRule
+org/openstreetmap/atlas/checks/maproulette/TestMapRouletteConnection.java
+ org.openstreetmap.atlas.checks.maproulette.TestMapRouletteConnection
+org/openstreetmap/atlas/checks/validation/tag/ShortNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ShortNameCheckTest
+org/openstreetmap/atlas/checks/commands/AtlasChecksLogDiffSubCommandTest.java
+ org.openstreetmap.atlas.checks.commands.AtlasChecksLogDiffSubCommandTest
+org/openstreetmap/atlas/checks/validation/relations/OneMemberRelationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.OneMemberRelationCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/OverlappingEdgeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.OverlappingEdgeCheckTestRule
+org/openstreetmap/atlas/checks/validation/intersections/RelationBoundaryTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.RelationBoundaryTest
+org/openstreetmap/atlas/checks/validation/relations/InvalidSignBoardRelationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidSignBoardRelationCheckTestRule
+org/openstreetmap/atlas/checks/validation/areas/AreasWithHighwayTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.AreasWithHighwayTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/TollValidationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.TollValidationCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SharpAngleCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SharpAngleCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/TollValidationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.TollValidationCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/InconsistentRoadClassificationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.InconsistentRoadClassificationCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SinkIslandCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SinkIslandCheckTest
+org/openstreetmap/atlas/checks/validation/relations/MissingRelationTypeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.MissingRelationTypeCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/TaskTest.java
+ org.openstreetmap.atlas.checks.maproulette.data.TaskTest
+org/openstreetmap/atlas/checks/validation/tag/LongNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.LongNameCheckTest
+org/openstreetmap/atlas/checks/base/checks/CheckResourceLoaderTestCheck.java
+ org.openstreetmap.atlas.checks.base.checks.CheckResourceLoaderTestCheck
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutHighwayTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutHighwayTagCheckTestRule
+org/openstreetmap/atlas/checks/flag/FlaggedRelationTestRule.java
+ org.openstreetmap.atlas.checks.flag.FlaggedRelationTestRule
+org/openstreetmap/atlas/checks/validation/areas/ConcerningAngleBuildingCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.ConcerningAngleBuildingCheckTestRule
+org/openstreetmap/atlas/checks/distributed/ShardedIntegrityChecksSparkJobTestRule.java
+ org.openstreetmap.atlas.checks.distributed.ShardedIntegrityChecksSparkJobTestRule
+org/openstreetmap/atlas/checks/validation/areas/PoolSizeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.PoolSizeCheckTestRule
+org/openstreetmap/atlas/checks/flag/CheckFlagTest.java
+ org.openstreetmap.atlas.checks.flag.CheckFlagTest
+org/openstreetmap/atlas/checks/validation/tag/MixedCaseNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.MixedCaseNameCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/cooperative_challenge/GeometryChangeOperationTest.java
+ org.openstreetmap.atlas.checks.maproulette.data.cooperative_challenge.GeometryChangeOperationTest
+org/openstreetmap/atlas/checks/validation/relations/DuplicateRelationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.DuplicateRelationCheckTest
+org/openstreetmap/atlas/checks/validation/tag/ConflictingTagCombinationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ConflictingTagCombinationCheckTestRule
+org/openstreetmap/atlas/checks/validation/intersections/SelfIntersectingPolyLineCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.SelfIntersectingPolyLineCheckTest
+org/openstreetmap/atlas/checks/validation/points/AddressPointMatchCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.AddressPointMatchCheckTestRule
+org/openstreetmap/atlas/checks/event/CheckFlagTippecanoeProcessorTest.java
+ org.openstreetmap.atlas.checks.event.CheckFlagTippecanoeProcessorTest
+org/openstreetmap/atlas/checks/validation/intersections/BigNodeBadDataCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.BigNodeBadDataCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/FloatingEdgeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.FloatingEdgeCheckTestRule
+org/openstreetmap/atlas/checks/commands/AtlasChecksGeoJSONDiffSubCommandTest.java
+ org.openstreetmap.atlas.checks.commands.AtlasChecksGeoJSONDiffSubCommandTest
+org/openstreetmap/atlas/checks/validation/linear/edges/MalformedRoundaboutCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.MalformedRoundaboutCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/TunnelBridgeHeightLimitCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.TunnelBridgeHeightLimitCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/AbbreviatedNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.AbbreviatedNameCheckTestRule
+org/openstreetmap/atlas/checks/flag/FlaggedRelationTest.java
+ org.openstreetmap.atlas.checks.flag.FlaggedRelationTest
+org/openstreetmap/atlas/checks/validation/intersections/OceanBleedingCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.OceanBleedingCheckTestRule
+org/openstreetmap/atlas/checks/event/CheckFlagGeoJsonProcessorTestRule.java
+ org.openstreetmap.atlas.checks.event.CheckFlagGeoJsonProcessorTestRule
+org/openstreetmap/atlas/checks/validation/tag/StreetNameIntegersOnlyCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.StreetNameIntegersOnlyCheckTest
+org/openstreetmap/atlas/checks/maproulette/data/TaskTestRule.java
+ org.openstreetmap.atlas.checks.maproulette.data.TaskTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SinkIslandCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SinkIslandCheckTestRule
+org/openstreetmap/atlas/checks/validation/points/AddressStreetNameCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.AddressStreetNameCheckTest
+org/openstreetmap/atlas/checks/validation/points/DuplicatePointCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.DuplicatePointCheckTestRule
+org/openstreetmap/atlas/checks/flag/FlaggedPointTest.java
+ org.openstreetmap.atlas.checks.flag.FlaggedPointTest
+org/openstreetmap/atlas/checks/validation/intersections/IntersectionAtDifferentLayersCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.IntersectionAtDifferentLayersCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutValenceCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutValenceCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/UnusualLayerTagsCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.UnusualLayerTagsCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SuddenHighwayTypeChangeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SuddenHighwayTypeChangeCheckTest
+org/openstreetmap/atlas/checks/validation/intersections/IntersectingBuildingsCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.IntersectingBuildingsCheckTest
+org/openstreetmap/atlas/checks/validation/tag/UnknownHighwayTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.UnknownHighwayTagCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SeparateSidewalkTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SeparateSidewalkTagCheckTest
+org/openstreetmap/atlas/checks/utility/CommonMethodsTest.java
+ org.openstreetmap.atlas.checks.utility.CommonMethodsTest
+org/openstreetmap/atlas/checks/validation/intersections/HighwayIntersectionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.intersections.HighwayIntersectionCheckTest
+org/openstreetmap/atlas/checks/validation/areas/WaterAreaCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.WaterAreaCheckTest
+org/openstreetmap/atlas/checks/validation/linear/lines/WaterWayCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.lines.WaterWayCheckTestRule
+org/openstreetmap/atlas/checks/maproulette/data/cooperative_challenge/GeometryChangeOperationTestRule.java
+ org.openstreetmap.atlas.checks.maproulette.data.cooperative_challenge.GeometryChangeOperationTestRule
+org/openstreetmap/atlas/checks/validation/areas/PedestrianAreaOverlappingEdgeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.PedestrianAreaOverlappingEdgeCheckTestRule
+org/openstreetmap/atlas/checks/validation/EdgesTestCheck.java
+ org.openstreetmap.atlas.checks.validation.EdgesTestCheck
+org/openstreetmap/atlas/checks/validation/tag/ConflictingTagCombinationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ConflictingTagCombinationCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/OverlappingEdgeCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.OverlappingEdgeCheckTest
+org/openstreetmap/atlas/checks/validation/points/LoneNodeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.LoneNodeCheckTestRule
+org/openstreetmap/atlas/checks/database/FlagDatabaseSubCommandTest.java
+ org.openstreetmap.atlas.checks.database.FlagDatabaseSubCommandTest
+org/openstreetmap/atlas/checks/validation/tag/ConflictingAreaTagCombinationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ConflictingAreaTagCombinationCheckTest
+org/openstreetmap/atlas/checks/validation/areas/ShadowDetectionCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.areas.ShadowDetectionCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/ConstructionCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.ConstructionCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/InvalidTurnLanesValueCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.InvalidTurnLanesValueCheckTestRule
+org/openstreetmap/atlas/checks/base/PierTest.java
+ org.openstreetmap.atlas.checks.base.PierTest
+org/openstreetmap/atlas/checks/validation/relations/InvalidMultiPolygonRelationCheckTest.java
+ org.openstreetmap.atlas.checks.validation.relations.InvalidMultiPolygonRelationCheckTest
+org/openstreetmap/atlas/checks/flag/serializer/CheckFlagDeserializerTestRule.java
+ org.openstreetmap.atlas.checks.flag.serializer.CheckFlagDeserializerTestRule
+org/openstreetmap/atlas/checks/base/checks/PierTestRule.java
+ org.openstreetmap.atlas.checks.base.checks.PierTestRule
+org/openstreetmap/atlas/checks/validation/areas/AreasWithHighwayTagCheckTest.java
+ org.openstreetmap.atlas.checks.validation.areas.AreasWithHighwayTagCheckTest
+org/openstreetmap/atlas/checks/validation/geometry/InvalidGeometryCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.geometry.InvalidGeometryCheckTestRule
+org/openstreetmap/atlas/checks/flag/CheckFlagTestRule.java
+ org.openstreetmap.atlas.checks.flag.CheckFlagTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/RoundaboutMissingTagCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.RoundaboutMissingTagCheckTestRule
+org/openstreetmap/atlas/checks/validation/relations/RouteRelationCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.relations.RouteRelationCheckTestRule
+org/openstreetmap/atlas/checks/validation/linear/edges/SharpAngleCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SharpAngleCheckTest
+org/openstreetmap/atlas/checks/validation/tag/SimilarTagValueCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.SimilarTagValueCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/ConditionalRestrictionCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.ConditionalRestrictionCheckTest
+org/openstreetmap/atlas/checks/validation/points/AddressStreetNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.AddressStreetNameCheckTestRule
+org/openstreetmap/atlas/checks/validation/tag/FixMeReviewCheckTest.java
+ org.openstreetmap.atlas.checks.validation.tag.FixMeReviewCheckTest
+org/openstreetmap/atlas/checks/validation/points/InvalidMiniRoundaboutCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.InvalidMiniRoundaboutCheckTest
+org/openstreetmap/atlas/checks/validation/linear/edges/SnakeRoadCheckTest.java
+ org.openstreetmap.atlas.checks.validation.linear.edges.SnakeRoadCheckTest
+org/openstreetmap/atlas/checks/validation/points/EnclosedBuildingNodeCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.points.EnclosedBuildingNodeCheckTestRule
+org/openstreetmap/atlas/checks/utility/UniqueCheckFlagContainerTestRule.java
+ org.openstreetmap.atlas.checks.utility.UniqueCheckFlagContainerTestRule
+org/openstreetmap/atlas/checks/validation/points/DuplicateLocationInPolyLineCheckTest.java
+ org.openstreetmap.atlas.checks.validation.points.DuplicateLocationInPolyLineCheckTest
+org/openstreetmap/atlas/checks/validation/tag/MixedCaseNameCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.MixedCaseNameCheckTestRule
+org/openstreetmap/atlas/checks/base/checks/PierTestCheck.java
+ org.openstreetmap.atlas.checks.base.checks.PierTestCheck
+org/openstreetmap/atlas/checks/validation/intersections/IntersectingBuildingsTestCaseRule.java
+ org.openstreetmap.atlas.checks.validation.intersections.IntersectingBuildingsTestCaseRule
+org/openstreetmap/atlas/checks/validation/tag/DuplicateMapFeatureCheckTestRule.java
+ org.openstreetmap.atlas.checks.validation.tag.DuplicateMapFeatureCheckTestRule

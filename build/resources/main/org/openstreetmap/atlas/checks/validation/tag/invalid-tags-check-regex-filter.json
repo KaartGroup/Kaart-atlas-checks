@@ -1,0 +1,377 @@
+{
+  "filters": [
+    {
+      "tagNames": ["source"],
+      "regex": [
+        ".*(?i)\\bgoogle\\b.*",
+        ".*(?i)\\bhere\\b(?=.*map|.com)",
+        ".*(?i)\\bvworld\\b.*",
+        ".*(?i)\\bxdworld\\b.*"
+      ],
+      "exceptions":[],
+      "instruction": "The following element has an illegal source."
+    },
+    {
+      "instruction": "The tag: {0} has a value which does not match the typical format used for tags with distinct values (lowercase alphanumeric characters with no spaces).",
+      "regex": ["^(?:(?!^[a-z0-9_]+( *; *[a-z0-9_]+)*$).)+$"],
+      "tagNames": [
+        "abutters", "access", "admin_level", "aerialway", "aeroway", "amenity",
+        "barrier", "bicycle", "boat", "border_type", "boundary", "bridge", "building", "construction",
+        "covered", "craft", "crossing", "cutting",
+        "disused", "drive_in", "drive_through",
+        "electrified", "embankment", "emergency",
+        "fenced", "foot", "ford",
+        "geological", "goods",
+        "hgv", "highway", "historic",
+        "internet_access",
+        "landuse", "lanes", "leisure",
+        "man_made", "military", "mooring", "motorboat", "mountain_pass", "natural", "noexit",
+        "office",
+        "power", "public_transport",
+        "railway", "route",
+        "sac_scale", "service", "shop", "smoothness", "sport", "surface",
+        "tactile_paving", "toll", "tourism", "tracktype", "traffic_calming", "trail_visibility",
+        "tunnel",
+        "usage",
+        "vehicle",
+        "wall", "waterway", "wheelchair", "wood"
+      ],
+      "exceptions": [
+        {
+          "tagName": "aerialway",
+          "values": [
+            "j-bar",
+            "t-bar"
+          ]
+        },
+        {
+          "tagName": "barrier",
+          "values": [
+            "full-height_turnstile"
+          ]
+        },
+        {
+          "tagName": "man_made",
+          "values": [
+            "MDF"
+          ]
+        },
+        {
+          "tagName": "service",
+          "values": [
+            "drive-through"
+          ]
+        },
+        {
+          "tagName": "shop",
+          "values": [
+            "e-cigarette"
+          ]
+        },
+        {
+          "tagName": "surface",
+          "values": [
+            "concrete:plates",
+            "concrete:lanes",
+            "cobblestone:10",
+            "cobblestone:20",
+            "cobblestone:flattened",
+            "paving_stones:20",
+            "paving_stones:30",
+            "paving_stones:50"
+          ]
+        },
+        {
+          "tagName": "type",
+          "values": [
+            "associatedStreet",
+            "turnlanes:lengths", "turnlanes:turns",
+            "restriction:hgv", "restriction:caravan", "restriction:motorcar", "restriction:bus", "restriction:agricultural", "restriction:bicycle", "restriction:hazmat",
+            "TMC"
+          ]
+        }
+      ]
+    },
+    {
+      "instruction": "The tag: {0} contains MULTIPLE VALUES separated by semicolons.",
+      "regex": [";"],      
+      "tagNames": [
+        "addr:street",
+        "aerialway", 
+        "aeroway",         
+        "highway",
+        "lanes",
+        "maxspeed",
+        "name",
+        "railway",
+        "route",
+        "surface",
+        "telecom:medium",
+        "water", "waterway"
+      ],      
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} BEGINS WITH semicolons.",
+      "regex": ["^;"],
+      "tagNames": [
+        "addr:street",
+        "abutters", "access", "admin_level", "aerialway", "aeroway", "amenity",
+        "barrier", "bicycle", "boat", "border_type", "boundary", "bridge", "building", "construction",
+        "covered", "craft", "crossing", "cuisine", "cutting",
+        "disused", "drive_in", "drive_through",
+        "electrified", "embankment", "emergency",
+        "fenced", "foot", "ford",
+        "geological", "goods",
+        "hgv", "highway", "historic",
+        "internet_access",
+        "landuse", "lanes", "leisure",
+        "man_made", "military", "mooring", "motorboat", "mountain_pass", "name", "natural", "noexit", "note",
+        "office",
+        "power", "public_transport",
+        "railway", "route",
+        "sac_scale", "service", "shop", "smoothness", "source", "source_ref", "sport", "surface",
+        "tactile_paving", "toll", "tourism", "tracktype", "traffic_calming", "trail_visibility",
+        "tunnel",
+        "usage",
+        "vehicle",
+        "wall", "waterway", "wheelchair", "wood"
+      ],          
+      "exceptions": []
+    },    
+    {
+      "instruction": "The tag: {0} ENDS WITH semicolons.",
+      "regex": [";$"],
+      "tagNames": [
+        "addr:street",
+        "abutters", "access", "admin_level", "aerialway", "aeroway", "amenity",
+        "barrier", "bicycle", "boat", "border_type", "boundary", "bridge", "building", "construction",
+        "covered", "craft", "crossing", "cuisine", "cutting",
+        "disused", "drive_in", "drive_through",
+        "electrified", "embankment", "emergency",
+        "fenced", "foot", "ford",
+        "geological", "goods",
+        "hgv", "highway", "historic",
+        "internet_access",
+        "landuse", "lanes", "leisure",
+        "man_made", "military", "mooring", "motorboat", "mountain_pass", "name", "natural", "noexit", "note",
+        "office",
+        "power", "public_transport",
+        "railway", "route",
+        "sac_scale", "service", "shop", "smoothness", "source", "source_ref", "sport", "surface",
+        "tactile_paving", "toll", "tourism", "tracktype", "traffic_calming", "trail_visibility",
+        "tunnel",
+        "usage",
+        "vehicle",
+        "wall", "waterway", "wheelchair", "wood"
+      ],          
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains EMPTY SPACE in between semicolons.",
+      "regex": [";\\s*;"],
+      "tagNames": [
+        "addr:street",
+        "abutters", "access", "admin_level", "aerialway", "aeroway", "amenity",
+        "barrier", "bicycle", "boat", "border_type", "boundary", "bridge", "building", "construction",
+        "covered", "craft", "crossing", "cuisine", "cutting",
+        "disused", "drive_in", "drive_through",
+        "electrified", "embankment", "emergency",
+        "fenced", "foot", "ford",
+        "geological", "goods",
+        "hgv", "highway", "historic",
+        "internet_access",
+        "landuse", "lanes", "leisure",
+        "man_made", "military", "mooring", "motorboat", "mountain_pass", "name", "natural", "noexit", "note",
+        "office",
+        "power", "public_transport",
+        "railway", "route",
+        "sac_scale", "service", "shop", "smoothness", "source", "source_ref", "sport", "surface",
+        "tactile_paving", "toll", "tourism", "tracktype", "traffic_calming", "trail_visibility",
+        "tunnel",
+        "usage",
+        "vehicle",
+        "wall", "waterway", "wheelchair", "wood"
+      ],             
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains MULTIPLE VALUES separated by FORWARD SLASH '/'.",
+      "regex": ["[A-Z0-9]{5}\\s?/"],
+      "tagNames": [
+        "addr:street",
+        "aerialway", 
+        "aeroway", 
+        "highway", 
+        "lanes",
+        "railway", 
+        "route", 
+        "waterway"],
+      "exceptions": [
+        {
+          "tagName": "addr:street",
+          "values": [
+            "Vehicular/ Peatonal"
+          ]
+        }
+      ]
+    },
+    {
+      "instruction": "The tag: {0} contains MULTIPLE VALUES separated by BACKSLASH '\\'.",
+      "regex": ["\\\\"],
+      "tagNames": [
+        "addr:street",
+        "aerialway", 
+        "aeroway", 
+        "highway", 
+        "lanes",
+        "railway", 
+        "route", 
+        "waterway"],
+      "exceptions": []
+    },    
+    {
+      "instruction": "The tag: {0} contains MULTIPLE VALUES separated by PLUS sign '+'.",
+      "regex": ["\\+"],
+      "tagNames": [
+        "addr:street",
+        "aerialway", 
+        "aeroway", 
+        "highway", 
+        "lanes",
+        "railway", 
+        "route", 
+        "waterway"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains QUESTION MARK '?'.",
+      "regex": ["\\?"],
+      "tagNames": [
+        "addr:street",
+        "aerialway", 
+        "aeroway", 
+        "highway", 
+        "lanes",
+        "name", 
+        "railway", 
+        "route", 
+        "waterway"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} is misspelled. Please pay attention to spellings, letter case and plurals. You can use semicolons to separate multiple values",
+      "regex": [""],
+      "tagNames": [
+        "fixeme", "FIXME1", "FIXME2", "FIXME3", "FIXM:classify",
+        "sourcex", "sourceq", "sourcew", "souece", "souece:name:br",
+        "neme", "neme:en", "mane", "mane:th",
+        "acgricultural",
+        "abandonned", 
+        "admin_leve",
+        "adress",
+        "air_conditoning",
+        "areal",
+        "battiment",
+        "benc", "benc:type",
+        "brach",
+        "castle_typ",
+        "canoa", "canoa:conditional",
+        "check_data",
+        "colapsed",
+        "comemorates ",
+        "comunication", "comunication:antenne",
+        "coverd",
+        "Cranmore_ID",
+        "crossing_red",
+        "cuisune", "cuisune:ja",
+        "deposit_occurrenct",
+        "discription",
+        "distroyed:highway", "destropyed:highway",
+        "disued", "disued:shop", "\\disused:shop",
+        "divison", "divison_code",
+        "emercency", "emercency:lock_beam:material",
+        "entre",
+        "hiling",
+        "hosehold", "Hosehold", "Hosehold Code",
+        "heritgage",
+        "incorect", "incorect:name",
+        "ire", "ires", "ire_operator",
+        "levepart",
+        "motocar",
+        "naame", "naame:hi",
+        "occurrenct",
+        "parkingu",
+        "propoed", "propoed:name",
+        "projet",
+        "ptch",
+        "refgee",
+        "seasonan", "seasonan:winter:bicycle",
+        "sercurity",
+        "smoothnes",
+        "sort_name",
+        "surfac",
+        "surrey",
+        "tenporary", "emporary",
+        "trafic", "trafic_sign",
+        "whitewate", "whitewate:rapid_grade",
+        "with"
+      ],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains badly written word etang, please verify if accent and capital first letter \u00C9tang should be used instead.",
+      "regex": ["(?i)etang "],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains badly written word ecole, please verify if accent and capital first letter should be \u00C9cole used instead.",
+      "regex": ["(?i)ecole"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains badly written word eglise, please verify if accent and capital first letter \u00C9glise should be used instead.",
+      "regex": ["(?i)eglise"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains cimetiere word not found in dictionary, please verify if accent and capital first letter cimeti\\u00E8re should be used instead.",      
+      "regex": ["(?i)cimetiere"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains encoding problem `, please verify if single quote \u0027 should be used instead of `.",      
+      "regex": ["`"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains 2 or more consecutive words with all caps.",      
+      "regex": ["[A-Z]{3}\\s[A-Z]"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains all caps in one word.",      
+      "regex": ["[A-Z]{6}"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains initials stuck to the name, consider adding space after the initial.",      
+      "regex": ["[A-Z]{1}[.][A-Z]{2}"],
+      "tagNames": ["name"],
+      "exceptions": []
+    },
+    {
+      "instruction": "The tag: {0} contains too many spaces.",      
+      "regex": ["\\s{3}"],
+      "tagNames": ["name"],
+      "exceptions": []
+    }
+  ]
+}

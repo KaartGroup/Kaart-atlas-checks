@@ -1,0 +1,18 @@
+{
+  "SomeCheck": {
+    "challenge": {
+      "name": "Address Point Match",
+      "override.URY.name": "Address Point Match / Coincidencia de punto de dirección"
+    }
+  },
+  "SomeOtherCheck": {
+    "challenge": {
+      "name": "Spiky Buildings"
+    }
+  },
+  "AnotherCheck": {
+    "challenge": {
+      "name": "Intersecting Lines"
+    }
+  }
+}
